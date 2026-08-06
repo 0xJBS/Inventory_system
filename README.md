@@ -18,7 +18,7 @@ A RESTful API built with Flask for managing inventory items, integrated with the
 
 1. **Clone Repository & Setup Virtual Environment**:
    ```bash
-   git clone <your-github-repo-link>
+   git clone https://github.com/0xJBS/Inventory_system.git
    cd inventory_system
    python -m venv venv
    source venv/bin/activate  # On Windows: venv\Scripts\activate
